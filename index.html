@@ -115,11 +115,11 @@ window.addEventListener('online',()=>syncNow());
 
 /* ---------- programme ---------- */
 const PROG={
- A:{name:'Chest + Triceps',ex:[['Incline dumbbell press',3,'6-10'],['Machine / plate-loaded chest press',3,'8-12'],['Cable fly (low-to-high)',3,'10-15'],['Overhead cable triceps extension',3,'10-15'],['Rope pushdown',2,'12-15']]},
- B:{name:'Shoulders + Biceps',ex:[['Seated DB shoulder press (neutral grip)',3,'6-10'],['Cable lateral raise',4,'12-20'],['Reverse pec-deck / face pull',3,'12-20'],['Incline dumbbell curl',3,'8-12'],['Cable / hammer curl',2,'10-15']]},
- C:{name:'Chest + Arms',ex:[['Flat dumbbell press',3,'8-12'],['Pec deck / machine fly',3,'12-15'],['Close-grip push-up / machine dip',2,'8-15'],['EZ-bar skull crusher / cable kickback',3,'10-15'],['EZ-bar / preacher curl',3,'8-12'],['Bayesian cable curl',2,'12-15']]},
- D:{name:'Shoulders + Upper back',ex:[['Machine / landmine press',3,'8-12'],['Lat pulldown (neutral/medium grip)',3,'8-12'],['Chest-supported row',3,'8-12'],['Dumbbell lateral raise',3,'12-20'],['Rear delt cable fly',3,'15-20'],['Cable external rotation',2,'12-15']]},
- E:{name:'Short lower day',ex:[['Leg press',3,'8-12'],['Romanian deadlift',3,'8-12'],['Leg curl',2,'10-15'],['Calf raise',3,'10-15']]},
+ A:{name:'Chest + Triceps',ex:[['Incline dumbbell press',3,'6-10'],['Overhead cable triceps extension',4,'10-15'],['Rope pushdown',3,'12-15'],['Machine / landmine press',3,'10-15']]},
+ B:{name:'Shoulders + Biceps',ex:[['Shoulder press (Machine)',3,'8-12'],['Reverse flies',3,'12-20'],['Incline dumbbell curl',3,'8-12'],['Cable / hammer curl',3,'10-15']]},
+ C:{name:'Chest + Arms',ex:[['Flat dumbbell press',4,'8-12'],['Butterflies',4,'10-15'],['EZ-bar skull crusher / cable kickback',3,'10-15'],['Cable / hammer curl',3,'10-15']]},
+ D:{name:'Shoulders + Upper back',ex:[['Machine / landmine press',3,'8-12'],['Lat pulldown (neutral/medium grip)',4,'8-12'],['Chest-supported row',4,'8-12'],['Dumbbell lateral raise',3,'12-20']]},
+ E:{name:'Lower',ex:[['Leg press',4,'8-12'],['Leg curl',3,'10-15'],['Leg extension',3,'10-15'],['Calf raise',3,'10-15']]},
 };
 const today=()=>{const d=new Date();return new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
